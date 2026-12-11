@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 - 💬 Ask me about：数据科学，人工智能，Vibecoding，英语学习工具
 - 📫 How to reach me：EigenCrab@outlook.com
 - 😄 Pronouns：他
-- ⚡ Fun fact：向“显然”之物发问，为“无用”之美驻足。
+- ⚡ My Love：向“显然”之物发问，为“无用”之美驻足。
 
 
 ## 🧩 Projects
