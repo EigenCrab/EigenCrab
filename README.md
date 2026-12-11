@@ -18,9 +18,9 @@ Here are some ideas to get you started:
 - 👯 I'm looking to collaborate on：AI绘画，数据分析
 - 🤔 I'm looking for help with：AI绘画的原理及应用
 - 💬 Ask me about：数据科学，人工智能，Vibecoding，英语学习工具
-- 📫 How to reach me：1403256978@qq.com
+- 📫 How to reach me：EigenCrab@outlook.com
 - 😄 Pronouns：他
-- ⚡ Fun fact：数学很漂亮，你也是
+- ⚡ Fun fact：向“显然”之物发问，为“无用”之美驻足。
 
 
 ## 🧩 Projects
@@ -34,4 +34,4 @@ Here are some ideas to get you started:
 
 ## 🛠 Tech
 
-`Python` · `JavaScript` · `HTML / CSS` · `Pandas / NumPy` · `Claude Code`
+`Python` · `JavaScript` · `HTML / CSS` · `Pandas / NumPy` · `Claude Code`· `R`
